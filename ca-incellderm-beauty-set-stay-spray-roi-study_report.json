@@ -862,5 +862,9 @@
       ],
       "conclusion": "L'évaluation RIMAN RESEARCH du INCELLDERM Beauty Set & Stay Makeup Spray au Canada démontre une technologie de formulation supérieure, notamment en stabilité de nano-émulsion et profils de sécurité pour peaux sensibles. Cependant, le succès commercial est entravé par une sensibilité significative aux prix et un manque de communication réglementaire claire, résultant en un NPS négatif. Les interventions stratégiques axées sur les améliorations ergonomiques de l'emballage, des messages de valeur par utilisation renforcés et des modèles de partenariat B2B robustes sont essentielles pour convertir la haute satisfaction technique en croissance durable du marché."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
